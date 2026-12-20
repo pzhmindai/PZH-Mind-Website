@@ -23,7 +23,7 @@ The following representative external assets also returned HTTP 200 on 2026-12-2
 - No image files have been copied into this repository yet.
 - No image URLs or source code references have been changed.
 - The six CSV exports were not copied; they may contain application data and are not static assets.
-- Only representative Base44 app-files URLs were checked. The full logo gallery and every project logo still need an exhaustive URL/status and file-format audit.
+- A follow-up scan extracted all 31 unique image URLs referenced by `brand.js`, `logos.js`, and the shared image fallback component. All 31 returned HTTP 200 after following redirects on 2026-12-20, with image content types. This confirms reachability for the references in those three files; it does not yet verify every downloaded file's signature, dimensions, or licensing.
 - A successful HTTP response proves current reachability, not ownership/licensing or long-term availability.
 
 ## Next safe steps
