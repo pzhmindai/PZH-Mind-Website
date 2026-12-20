@@ -1,0 +1,36 @@
+{
+  "name": "SiteSettings",
+  "type": "object",
+  "properties": {
+    "studio_name": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "status_line": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "contact_email": {
+      "type": "string"
+    },
+    "contact_phone": {
+      "type": "string"
+    },
+    "timezone_city": {
+      "type": "string"
+    },
+    "resume_file_url": {
+      "type": "string"
+    },
+    "social_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

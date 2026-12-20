@@ -1,0 +1,91 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "client": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string"
+    },
+    "overview": {
+      "type": "string"
+    },
+    "objective": {
+      "type": "string"
+    },
+    "challenge": {
+      "type": "string"
+    },
+    "solution": {
+      "type": "string"
+    },
+    "result": {
+      "type": "string"
+    },
+    "cover_image": {
+      "type": "string"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "live_url": {
+      "type": "string"
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "order": {
+      "type": "number"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "technologies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "gallery": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "title",
+    "slug"
+  ]
+}

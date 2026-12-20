@@ -1,0 +1,41 @@
+{
+  "name": "ResumeEntry",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "experience",
+        "education",
+        "focus",
+        "certification"
+      ]
+    },
+    "organization": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "image_crop": {
+      "type": "string",
+      "description": "Optional crop of the image as fractions: x,y,w,h"
+    },
+    "order": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "title",
+    "type"
+  ]
+}

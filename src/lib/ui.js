@@ -1,0 +1,1 @@
+export const WRAP = "mx-auto max-w-[1320px] px-5 sm:px-8";
