@@ -81,6 +81,17 @@ export default function ProjectDetail() {
         </a>
       )}
 
+      {project.cover_image && (
+        <img src={project.cover_image} alt={`${project.title} — cover`} className="mt-10 max-h-[560px] w-full rounded-sm border border-border/60 object-cover" loading="eager" decoding="async" />
+      )}
+      {Array.isArray(project.gallery) && project.gallery.length > 0 && (
+        <section className="mt-8 grid gap-4 sm:grid-cols-2">
+          {project.gallery.map((src, index) => (
+            <img key={src} src={src} alt={`${project.title} — gallery ${index + 1}`} className="h-64 w-full rounded-sm border border-border/60 object-cover" loading="lazy" decoding="async" />
+          ))}
+        </section>
+      )}
+
       <div className="mt-12 space-y-10">
         <Block title="درباره پروژه" text={project.overview} />
         <Block title="هدف" text={project.objective} />
