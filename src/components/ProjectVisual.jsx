@@ -1,15 +1,17 @@
-import { LOGO_URL } from "@/lib/brand";
+import { PZH_PROJECT_ART_URL } from "@/lib/brand";
 
 const BASE = "https://base44.app/api/apps/6ac7867843f4886b14440692/files/mp/public/6ac7867843f4886b14440692/";
 const PROJECT_LOGOS = {
-  "pzh-mind": LOGO_URL,
+  "pzh-mind": PZH_PROJECT_ART_URL,
   burgerism: BASE + "30f4154d2_IMG_20260928_141839_845.jpg",
   meridian: BASE + "b79c22ae5_file_0000000089b48210a4294748a13a3636.png",
 };
 
 export default function ProjectVisual({ project }) {
-  const cover = project.cover_image;
-  const logo = project.logo_url || PROJECT_LOGOS[project.slug];
+  // The PZH Mind project uses its dedicated golden 3D brain artwork.
+  const isPzh = project.slug === "pzh-mind";
+  const cover = isPzh ? PZH_PROJECT_ART_URL : project.cover_image;
+  const logo = isPzh ? PZH_PROJECT_ART_URL : (project.logo_url || PROJECT_LOGOS[project.slug]);
   const src = cover || logo;
 
   if (src) {
@@ -17,7 +19,7 @@ export default function ProjectVisual({ project }) {
       <div className={`flex min-h-[220px] w-full items-center justify-center overflow-hidden ${cover ? "bg-black/20 p-0" : "bg-background/70 p-5"}`}>
         <img
           src={src}
-          alt={cover ? `${project.title} — project preview` : `${project.title} logo`}
+          alt={`${project.title} — ${isPzh ? "3D golden brain artwork" : cover ? "project preview" : "project logo"}`}
           className={cover ? "h-[270px] w-full object-cover" : `max-h-[220px] max-w-full object-contain ${project.slug === "burgerism" ? "mix-blend-normal" : ""}`}
           loading="eager"
           decoding="async"
