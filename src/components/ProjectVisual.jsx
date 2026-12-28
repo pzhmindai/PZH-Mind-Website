@@ -8,14 +8,17 @@ const PROJECT_LOGOS = {
 };
 
 export default function ProjectVisual({ project }) {
-  const src = project.logo_url || PROJECT_LOGOS[project.slug];
+  const cover = project.cover_image;
+  const logo = project.logo_url || PROJECT_LOGOS[project.slug];
+  const src = cover || logo;
+
   if (src) {
     return (
-      <div className="flex min-h-[220px] w-full items-center justify-center overflow-hidden bg-background/70 p-5">
+      <div className={`flex min-h-[220px] w-full items-center justify-center overflow-hidden ${cover ? "bg-black/20 p-0" : "bg-background/70 p-5"}`}>
         <img
           src={src}
-          alt={`${project.title} logo`}
-          className={`max-h-[220px] max-w-full object-contain ${project.slug === "burgerism" ? "mix-blend-normal" : ""}`}
+          alt={cover ? `${project.title} — project preview` : `${project.title} logo`}
+          className={cover ? "h-[270px] w-full object-cover" : `max-h-[220px] max-w-full object-contain ${project.slug === "burgerism" ? "mix-blend-normal" : ""}`}
           loading="eager"
           decoding="async"
         />
