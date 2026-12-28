@@ -1,10 +1,10 @@
 const B = "https://base44.app/api/apps/6ac7867843f4886b14440692/files/mp/public/6ac7867843f4886b14440692/";
 
 // Approved PZH Mind header wordmark: networked brain + PZH MIND
-export const HEADER_LOGO_URL = "https://media.base44.com/images/public/6ac7867843f4886b14440692/a894c640963398cca985e829a5eef157_1000020577.png";
+export const HEADER_LOGO_URL = "https://media.base44.com/images/public/6ac7867843f4886b14440692/adbf820900e086582e8d767ab8180453_1000020577.png";
 
 // Approved 3D golden brain artwork for the PZH Mind project card
-export const PZH_PROJECT_ART_URL = "https://media.base44.com/images/public/6ac7867843f4886b14440692/525a4f15ce7de6e97e8fad3a9102bfc2_1000020574.png";
+export const PZH_PROJECT_ART_URL = "https://media.base44.com/images/public/6ac7867843f4886b14440692/855c0cdc9d4504adb46891cf85c00a26_1000020574.png";
 
 // Backward-compatible brand alias
 export const LOGO_URL = HEADER_LOGO_URL;
