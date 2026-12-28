@@ -33,10 +33,10 @@ export default function Contact() {
     setSending(true);
     try {
       await base44.entities.ContactMessage.create(form);
-      toast({ title: "درخواست شما ثبت شد", description: "به‌زودی برای شروع گفت‌وگو با شما تماس می‌گیریم." });
+      toast({ title: "پیش‌نویس ایمیل آماده شد", description: "پیش‌نویس در برنامه ایمیل شما باز شد؛ برای ارسال، آن را تأیید کنید." });
       setForm(EMPTY);
     } catch (err) {
-      toast({ title: "ارسال درخواست ناموفق بود", variant: "destructive" });
+      toast({ title: "آماده‌سازی ایمیل درخواست ناموفق بود", variant: "destructive" });
     } finally {
       setSending(false);
     }
@@ -47,7 +47,7 @@ export default function Contact() {
       <PageHeader
         eyebrow="تماس"
         title="پروژه‌تان را شروع کنیم."
-        description="فرم زیر را پر کنید؛ اطلاعات پروژه در سیستم PZH Mind ثبت می‌شود و برای شروع گفت‌وگو با شما تماس می‌گیریم."
+        description="فرم زیر را تکمیل کنید؛ برنامه ایمیل شما با جزئیات درخواست باز می‌شود تا پس از بررسی آن را ارسال کنید."
         stats={[
           { label: "موقعیت", value: "تهران، ایران" },
           { label: "پاسخ‌گویی", value: "از طریق ایمیل" }

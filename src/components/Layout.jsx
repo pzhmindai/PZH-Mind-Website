@@ -135,7 +135,7 @@ export default function Layout() {
               <Image src={GOLDEN_LOGO_URL} alt="لوگوی PZH Mind" fittingType="fit" className="h-8 w-auto" />
               <p>© ۲۰۲۶ PZH Mind — تمامی حقوق محفوظ است.</p>
             </div>
-            <p>طراحی و توسعه: مهندسی مکانیک نیمه‌تمام</p>
+            <p>استودیوی دیجیتال هوشمند</p>
           </div>
         </div>
       </footer>
