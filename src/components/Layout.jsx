@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet } from "react-router-dom";
 import { Menu, X, MapPin } from "lucide-react";
 import OpeningFlash from "@/components/OpeningFlash";
 import BrandLogo from "@/components/BrandLogo";
+import { GOLDEN_LOGO_URL } from "@/lib/brand";
 import { WRAP } from "@/lib/ui";
 
 const NAV = [
@@ -132,7 +133,7 @@ export default function Layout() {
         <div className="border-t border-border/70">
           <div className={`${WRAP} flex flex-col items-center justify-between gap-3 py-5 text-xs text-muted-foreground md:flex-row`}>
             <div className="flex items-center gap-3">
-              <span className="pzh-footer-gold-mark" aria-hidden="true">PZH</span>
+              <img src={GOLDEN_LOGO_URL} alt="PZH Mind" className="h-8 w-auto object-contain" loading="lazy" decoding="async" />
               <p>© ۲۰۲۶ PZH Mind — تمامی حقوق محفوظ است.</p>
             </div>
             <p>استودیوی دیجیتال هوشمند</p>
