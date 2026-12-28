@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet } from "react-router-dom";
 import { Menu, X, MapPin } from "lucide-react";
+import OpeningFlash from "@/components/OpeningFlash";
 import BrandLogo from "@/components/BrandLogo";
-import { Image } from "@/components/ui/image";
-import { GOLDEN_LOGO_URL } from "@/lib/brand";
 import { WRAP } from "@/lib/ui";
 
 const NAV = [
@@ -37,6 +36,7 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">
+      <OpeningFlash />
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-colors ${
           scrolled || open
@@ -132,7 +132,7 @@ export default function Layout() {
         <div className="border-t border-border/70">
           <div className={`${WRAP} flex flex-col items-center justify-between gap-3 py-5 text-xs text-muted-foreground md:flex-row`}>
             <div className="flex items-center gap-3">
-              <Image src={GOLDEN_LOGO_URL} alt="لوگوی PZH Mind" fittingType="fit" className="h-8 w-auto" />
+              <span className="pzh-footer-gold-mark" aria-hidden="true">PZH</span>
               <p>© ۲۰۲۶ PZH Mind — تمامی حقوق محفوظ است.</p>
             </div>
             <p>استودیوی دیجیتال هوشمند</p>
