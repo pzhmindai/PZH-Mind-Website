@@ -42,6 +42,10 @@ export const STACK_ITEMS = [
 ];
 
 export const RESUME_ENTRIES = [
+  { id: "c01", title: "Elements of AI", type: "certification", organization: "University of Helsinki", period: "1405", image_url: "https://media.base44.com/images/public/6ac0f7aca731a490428ef466/3f162f7d9_grok_1791307402692.jpg", order: 1 },
+  { id: "c02", title: "Claude 101", type: "certification", organization: "Anthropic", period: "1405", description: "Certificate of Completion", image_url: "https://media.base44.com/images/public/6ac0f7aca731a490428ef466/49291b1a5_Screenshot_20261004_003812_OneDrive.jpg", image_crop: "0.0345,0.3428,0.9302,0.3129", order: 2 },
+  { id: "c03", title: "Claude Code 101", type: "certification", organization: "Anthropic", period: "1405", description: "Certificate of Completion", image_url: "https://media.base44.com/images/public/6ac0f7aca731a490428ef466/971f1b01f_Screenshot_20261004_003824_OneDrive.jpg", image_crop: "0.0345,0.3428,0.9302,0.3129", order: 3 },
+  { id: "c04", title: "Introduction to Artificial Intelligence", type: "certification", organization: "IBM SkillsBuild", period: "شهریور ۱۴۰۵", description: "ALM-COURSE_4058918 · 1 hr 15 mins", image_url: "https://media.base44.com/images/public/6ac0f7aca731a490428ef466/498399328_Screenshot_20260830_161211_Chrome.jpg", order: 4 },
   { id: "r01", title: "توسعه کسب‌وکار و فروش", type: "focus", description: "طراحی مسیر جذب مشتری، توسعه کانال‌های فروش و تبدیل نیاز کسب‌وکار به پروژه اجرایی.", order: 1 },
   { id: "r02", title: "مدیریت برند و پروژه", type: "focus", description: "هماهنگی هویت برند، برنامه‌ریزی پروژه و مدیریت تحویل خروجی‌های دیجیتال.", order: 2 },
   { id: "r03", title: "محصولات دیجیتال و وب", type: "focus", description: "طراحی و توسعه وب‌سایت‌ها، فروشگاه‌های آنلاین و ابزارهای دیجیتال.", order: 3 },
